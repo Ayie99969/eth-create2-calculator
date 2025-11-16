@@ -27,6 +27,6 @@
     "ethers": "^5.0.19"
   },
   "devDependencies": {
-    "mocha": "^8.2.1"
+    "mocha": "^11.7.5"
   }
 }
